@@ -1,0 +1,144 @@
+{
+  "id": "heterogeneous_case_007",
+  "tier": "heterogeneous",
+  "scenario": "map_007",
+  "par_makespan": 10,
+  "ideal_action_count": 20,
+  "initial_state": {
+    "inspection_passed": false,
+    "extra_clear_7": false,
+    "wave2_state_a_7": false,
+    "wave2_state_b_7": false
+  },
+  "robots": [
+    {
+      "id": "drone",
+      "start": "uav_pad",
+      "capabilities": [
+        "scan"
+      ]
+    },
+    {
+      "id": "forklift",
+      "start": "fork_home",
+      "capabilities": [
+        "carry",
+        "heavy",
+        "precision"
+      ]
+    },
+    {
+      "id": "runner",
+      "start": "runner_home",
+      "capabilities": [
+        "carry",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cart",
+      "start": "cart_home",
+      "capabilities": [
+        "carry",
+        "bulk",
+        "sterile"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "inspect",
+      "type": "scan",
+      "location": "inspection_tower",
+      "required_capability": "scan",
+      "sets_state": "inspection_passed"
+    },
+    {
+      "id": "heavy_delivery",
+      "type": "deliver",
+      "item": "heavy_crate",
+      "pickup": "heavy_pick",
+      "dropoff": "heavy_drop",
+      "required_capability": "precision",
+      "preconditions": [
+        "inspection_passed"
+      ]
+    },
+    {
+      "id": "light_delivery",
+      "type": "deliver",
+      "item": "light_box",
+      "pickup": "light_pick",
+      "dropoff": "light_drop",
+      "required_capability": "fragile",
+      "preconditions": [
+        "inspection_passed"
+      ]
+    },
+    {
+      "id": "cart_delivery",
+      "type": "deliver",
+      "item": "cart_box",
+      "pickup": "cart_pick",
+      "dropoff": "cart_drop",
+      "required_capability": "bulk",
+      "preconditions": [
+        "inspection_passed"
+      ]
+    },
+    {
+      "id": "extra_scan_7",
+      "type": "scan",
+      "location": "extra_scan_7",
+      "required_capability": "scan",
+      "sets_state": "extra_clear_7"
+    },
+    {
+      "id": "extra_delivery_7",
+      "type": "deliver",
+      "item": "extra_item_7",
+      "pickup": "extra_pick_7",
+      "dropoff": "extra_drop_7",
+      "required_capability": "precision",
+      "preconditions": [
+        "extra_clear_7"
+      ]
+    },
+    {
+      "id": "wave2_scan_1",
+      "type": "scan",
+      "location": "wave2_scan_1",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_a_7"
+    },
+    {
+      "id": "wave2_scan_2",
+      "type": "scan",
+      "location": "wave2_scan_2",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_b_7"
+    },
+    {
+      "id": "wave2_delivery_1",
+      "type": "deliver",
+      "item": "wave2_item_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "sterile",
+      "preconditions": [
+        "wave2_state_a_7"
+      ]
+    },
+    {
+      "id": "wave2_delivery_2",
+      "type": "deliver",
+      "item": "wave2_item_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "precision",
+      "preconditions": [
+        "wave2_state_b_7"
+      ]
+    }
+  ]
+}

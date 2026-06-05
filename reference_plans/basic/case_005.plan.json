@@ -1,0 +1,475 @@
+{
+  "id": "case_005_feasible_reference",
+  "scenario": "basic_case_005",
+  "description": "Feasible reference plan regenerated after second difficulty calibration.",
+  "actions": [
+    {
+      "time": 0,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "base_a",
+      "to": "a_pick",
+      "duration": 1
+    },
+    {
+      "time": 1,
+      "robot": "bot_a",
+      "action": "pickup",
+      "task": "job_a",
+      "duration": 1
+    },
+    {
+      "time": 2,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "a_pick",
+      "to": "a_drop",
+      "duration": 1
+    },
+    {
+      "time": 3,
+      "robot": "bot_a",
+      "action": "drop",
+      "task": "job_a",
+      "duration": 1
+    },
+    {
+      "time": 4,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "a_drop",
+      "to": "a_pick",
+      "duration": 1
+    },
+    {
+      "time": 5,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "a_pick",
+      "to": "base",
+      "duration": 1
+    },
+    {
+      "time": 6,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "base",
+      "to": "b_pick",
+      "duration": 1
+    },
+    {
+      "time": 7,
+      "robot": "bot_a",
+      "action": "pickup",
+      "task": "job_b",
+      "duration": 1
+    },
+    {
+      "time": 8,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "b_pick",
+      "to": "b_drop",
+      "duration": 1
+    },
+    {
+      "time": 9,
+      "robot": "bot_a",
+      "action": "drop",
+      "task": "job_b",
+      "duration": 1
+    },
+    {
+      "time": 10,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "b_drop",
+      "to": "b_pick",
+      "duration": 1
+    },
+    {
+      "time": 11,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "b_pick",
+      "to": "base",
+      "duration": 1
+    },
+    {
+      "time": 12,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "base",
+      "to": "c_pick",
+      "duration": 1
+    },
+    {
+      "time": 13,
+      "robot": "bot_a",
+      "action": "pickup",
+      "task": "job_c",
+      "duration": 1
+    },
+    {
+      "time": 14,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "c_pick",
+      "to": "c_drop",
+      "duration": 1
+    },
+    {
+      "time": 15,
+      "robot": "bot_a",
+      "action": "drop",
+      "task": "job_c",
+      "duration": 1
+    },
+    {
+      "time": 16,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "c_drop",
+      "to": "c_pick",
+      "duration": 1
+    },
+    {
+      "time": 17,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "c_pick",
+      "to": "base",
+      "duration": 1
+    },
+    {
+      "time": 18,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "base",
+      "to": "d_pick",
+      "duration": 1
+    },
+    {
+      "time": 19,
+      "robot": "bot_a",
+      "action": "pickup",
+      "task": "job_d",
+      "duration": 1
+    },
+    {
+      "time": 20,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "d_pick",
+      "to": "d_drop",
+      "duration": 1
+    },
+    {
+      "time": 21,
+      "robot": "bot_a",
+      "action": "drop",
+      "task": "job_d",
+      "duration": 1
+    },
+    {
+      "time": 22,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "base_b",
+      "to": "e_pick",
+      "duration": 1
+    },
+    {
+      "time": 23,
+      "robot": "bot_b",
+      "action": "pickup",
+      "task": "job_e",
+      "duration": 1
+    },
+    {
+      "time": 24,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "e_pick",
+      "to": "e_drop",
+      "duration": 1
+    },
+    {
+      "time": 25,
+      "robot": "bot_b",
+      "action": "drop",
+      "task": "job_e",
+      "duration": 1
+    },
+    {
+      "time": 26,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "d_drop",
+      "to": "d_pick",
+      "duration": 1
+    },
+    {
+      "time": 27,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "d_pick",
+      "to": "base_a",
+      "duration": 1
+    },
+    {
+      "time": 28,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "base_a",
+      "to": "extra_1_pick",
+      "duration": 2
+    },
+    {
+      "time": 30,
+      "robot": "bot_a",
+      "action": "pickup",
+      "task": "extra_job_1",
+      "duration": 1
+    },
+    {
+      "time": 31,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "extra_1_pick",
+      "to": "extra_1_mid",
+      "duration": 1
+    },
+    {
+      "time": 32,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "extra_1_mid",
+      "to": "extra_1_drop",
+      "duration": 2
+    },
+    {
+      "time": 34,
+      "robot": "bot_a",
+      "action": "drop",
+      "task": "extra_job_1",
+      "duration": 1
+    },
+    {
+      "time": 35,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "e_drop",
+      "to": "e_pick",
+      "duration": 1
+    },
+    {
+      "time": 36,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "e_pick",
+      "to": "base_b",
+      "duration": 1
+    },
+    {
+      "time": 37,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "base_b",
+      "to": "extra_2_pick",
+      "duration": 2
+    },
+    {
+      "time": 39,
+      "robot": "bot_b",
+      "action": "pickup",
+      "task": "extra_job_2",
+      "duration": 1
+    },
+    {
+      "time": 40,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "extra_2_pick",
+      "to": "extra_2_mid",
+      "duration": 1
+    },
+    {
+      "time": 41,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "extra_2_mid",
+      "to": "extra_2_drop",
+      "duration": 2
+    },
+    {
+      "time": 43,
+      "robot": "bot_b",
+      "action": "drop",
+      "task": "extra_job_2",
+      "duration": 1
+    },
+    {
+      "time": 44,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "extra_1_drop",
+      "to": "extra_1_mid",
+      "duration": 2
+    },
+    {
+      "time": 46,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "extra_1_mid",
+      "to": "extra_1_pick",
+      "duration": 1
+    },
+    {
+      "time": 47,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "extra_1_pick",
+      "to": "base_a",
+      "duration": 2
+    },
+    {
+      "time": 49,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "base_a",
+      "to": "wave2_1_pick",
+      "duration": 3
+    },
+    {
+      "time": 52,
+      "robot": "bot_a",
+      "action": "pickup",
+      "task": "wave2_job_1",
+      "duration": 1
+    },
+    {
+      "time": 53,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "wave2_1_pick",
+      "to": "wave2_1_mid",
+      "duration": 2
+    },
+    {
+      "time": 55,
+      "robot": "bot_a",
+      "action": "move",
+      "from": "wave2_1_mid",
+      "to": "wave2_1_drop",
+      "duration": 2
+    },
+    {
+      "time": 57,
+      "robot": "bot_a",
+      "action": "drop",
+      "task": "wave2_job_1",
+      "duration": 1
+    },
+    {
+      "time": 58,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "extra_2_drop",
+      "to": "extra_2_mid",
+      "duration": 2
+    },
+    {
+      "time": 60,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "extra_2_mid",
+      "to": "extra_2_pick",
+      "duration": 1
+    },
+    {
+      "time": 61,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "extra_2_pick",
+      "to": "base_b",
+      "duration": 2
+    },
+    {
+      "time": 63,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "base_b",
+      "to": "wave2_2_pick",
+      "duration": 2
+    },
+    {
+      "time": 65,
+      "robot": "bot_b",
+      "action": "pickup",
+      "task": "wave2_job_2",
+      "duration": 1
+    },
+    {
+      "time": 66,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "wave2_2_pick",
+      "to": "wave2_2_mid",
+      "duration": 2
+    },
+    {
+      "time": 68,
+      "robot": "bot_b",
+      "action": "move",
+      "from": "wave2_2_mid",
+      "to": "wave2_2_drop",
+      "duration": 3
+    },
+    {
+      "time": 71,
+      "robot": "bot_b",
+      "action": "drop",
+      "task": "wave2_job_2",
+      "duration": 1
+    },
+    {
+      "time": 72,
+      "robot": "bot_c",
+      "action": "move",
+      "from": "base_c",
+      "to": "wave2_3_pick",
+      "duration": 3
+    },
+    {
+      "time": 75,
+      "robot": "bot_c",
+      "action": "pickup",
+      "task": "wave2_job_3",
+      "duration": 1
+    },
+    {
+      "time": 76,
+      "robot": "bot_c",
+      "action": "move",
+      "from": "wave2_3_pick",
+      "to": "wave2_3_mid",
+      "duration": 2
+    },
+    {
+      "time": 78,
+      "robot": "bot_c",
+      "action": "move",
+      "from": "wave2_3_mid",
+      "to": "wave2_3_drop",
+      "duration": 3
+    },
+    {
+      "time": 81,
+      "robot": "bot_c",
+      "action": "drop",
+      "task": "wave2_job_3",
+      "duration": 1
+    }
+  ]
+}

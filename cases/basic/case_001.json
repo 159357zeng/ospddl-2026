@@ -1,0 +1,89 @@
+{
+  "id": "basic_case_001",
+  "tier": "basic",
+  "scenario": "map_001",
+  "par_makespan": 7,
+  "ideal_action_count": 14,
+  "initial_state": {},
+  "robots": [
+    {
+      "id": "bot_a",
+      "start": "depot_a",
+      "capabilities": [
+        "carry",
+        "bulk",
+        "fragile",
+        "sterile",
+        "priority"
+      ]
+    },
+    {
+      "id": "bot_b",
+      "start": "depot_b",
+      "capabilities": [
+        "carry",
+        "cold",
+        "bulk",
+        "oversize"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "deliver_a",
+      "type": "deliver",
+      "item": "pkg_a",
+      "pickup": "shelf_a",
+      "dropoff": "drop_a",
+      "required_capability": "bulk"
+    },
+    {
+      "id": "deliver_b",
+      "type": "deliver",
+      "item": "pkg_b",
+      "pickup": "shelf_b",
+      "dropoff": "drop_b",
+      "required_capability": "cold"
+    },
+    {
+      "id": "extra_job_1",
+      "type": "deliver",
+      "item": "extra_pkg_1",
+      "pickup": "extra_1_pick",
+      "dropoff": "extra_1_drop",
+      "required_capability": "fragile"
+    },
+    {
+      "id": "extra_job_2",
+      "type": "deliver",
+      "item": "extra_pkg_2",
+      "pickup": "extra_2_pick",
+      "dropoff": "extra_2_drop",
+      "required_capability": "bulk"
+    },
+    {
+      "id": "wave2_job_1",
+      "type": "deliver",
+      "item": "wave2_pkg_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "sterile"
+    },
+    {
+      "id": "wave2_job_2",
+      "type": "deliver",
+      "item": "wave2_pkg_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "oversize"
+    },
+    {
+      "id": "wave2_job_3",
+      "type": "deliver",
+      "item": "wave2_pkg_3",
+      "pickup": "wave2_3_pick",
+      "dropoff": "wave2_3_drop",
+      "required_capability": "priority"
+    }
+  ]
+}

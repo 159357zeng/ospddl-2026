@@ -1,0 +1,10 @@
+{
+  "id": "basic_incomplete",
+  "scenario": "basic_case_001",
+  "actions": [
+    {"time": 0, "robot": "bot_a", "action": "move", "from": "depot_a", "to": "shelf_a", "duration": 1},
+    {"time": 1, "robot": "bot_a", "action": "pickup", "task": "deliver_a", "duration": 1},
+    {"time": 2, "robot": "bot_a", "action": "move", "from": "shelf_a", "to": "drop_a", "duration": 1},
+    {"time": 3, "robot": "bot_a", "action": "drop", "task": "deliver_a", "duration": 1}
+  ]
+}

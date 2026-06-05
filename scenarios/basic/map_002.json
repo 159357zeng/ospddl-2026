@@ -1,0 +1,213 @@
+{
+  "id": "map_002",
+  "tier": "basic",
+  "description": "basic environment map for basic_case_002",
+  "map": {
+    "nodes": [
+      {
+        "id": "hub"
+      },
+      {
+        "id": "a1"
+      },
+      {
+        "id": "a2"
+      },
+      {
+        "id": "b1"
+      },
+      {
+        "id": "b2"
+      },
+      {
+        "id": "c1"
+      },
+      {
+        "id": "c2"
+      },
+      {
+        "id": "parking"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_mid"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_mid"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_mid"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_mid"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_mid"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "hub",
+        "to": "a1",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "a1",
+        "to": "a2",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "hub",
+        "to": "b1",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "b1",
+        "to": "b2",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "hub",
+        "to": "c1",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "c1",
+        "to": "c2",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "parking",
+        "to": "hub",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "parking",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_mid",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "hub",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_mid",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "parking",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_mid",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "hub",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_mid",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "parking",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_3_mid",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 3
+      }
+    ]
+  },
+  "resources": []
+}

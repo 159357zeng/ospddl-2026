@@ -1,0 +1,7 @@
+{
+  "id": "heterogeneous_wrong_capability",
+  "scenario": "heterogeneous_case_001",
+  "actions": [
+    {"time": 0, "robot": "ground_1", "action": "scan", "task": "scan_gate", "duration": 1}
+  ]
+}

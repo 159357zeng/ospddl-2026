@@ -1,0 +1,195 @@
+{
+  "id": "map_006",
+  "tier": "heterogeneous",
+  "description": "Two drones unlock two zones while two carriers execute dependent deliveries.",
+  "map": {
+    "nodes": [
+      {
+        "id": "drone_a_pad"
+      },
+      {
+        "id": "drone_b_pad"
+      },
+      {
+        "id": "scan_a"
+      },
+      {
+        "id": "scan_b"
+      },
+      {
+        "id": "carrier_a_home"
+      },
+      {
+        "id": "carrier_b_home"
+      },
+      {
+        "id": "a_pick"
+      },
+      {
+        "id": "a_drop"
+      },
+      {
+        "id": "b_pick"
+      },
+      {
+        "id": "b_drop"
+      },
+      {
+        "id": "c_pick"
+      },
+      {
+        "id": "c_drop"
+      },
+      {
+        "id": "extra_scan_6"
+      },
+      {
+        "id": "extra_pick_6"
+      },
+      {
+        "id": "extra_drop_6"
+      },
+      {
+        "id": "wave2_scan_1"
+      },
+      {
+        "id": "wave2_scan_2"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "drone_a_pad",
+        "to": "scan_a",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "drone_b_pad",
+        "to": "scan_b",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "carrier_a_home",
+        "to": "a_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "a_pick",
+        "to": "a_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "required_state": "zone_a_open"
+      },
+      {
+        "from": "carrier_b_home",
+        "to": "b_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "b_pick",
+        "to": "b_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "required_state": "zone_b_open"
+      },
+      {
+        "from": "carrier_a_home",
+        "to": "c_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "c_pick",
+        "to": "c_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "required_state": "zone_a_open"
+      },
+      {
+        "from": "drone_a_pad",
+        "to": "extra_scan_6",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "carrier_a_home",
+        "to": "extra_pick_6",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_pick_6",
+        "to": "extra_drop_6",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "extra_service_6",
+        "required_state": "extra_clear_6"
+      },
+      {
+        "from": "drone_a_pad",
+        "to": "wave2_scan_1",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "drone_b_pad",
+        "to": "wave2_scan_2",
+        "bidirectional": true,
+        "travel_time": 4
+      },
+      {
+        "from": "carrier_b_home",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_6",
+        "required_state": "wave2_state_a_6"
+      },
+      {
+        "from": "carrier_a_home",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_6",
+        "required_state": "wave2_state_b_6"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "extra_service_6",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_service_6",
+      "type": "critical_section"
+    }
+  ]
+}

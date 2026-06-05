@@ -1,0 +1,170 @@
+{
+  "id": "map_003",
+  "tier": "heterogeneous",
+  "description": "heterogeneous environment map for heterogeneous_case_003",
+  "map": {
+    "nodes": [
+      {
+        "id": "pad"
+      },
+      {
+        "id": "scan_a"
+      },
+      {
+        "id": "scan_b"
+      },
+      {
+        "id": "ground"
+      },
+      {
+        "id": "pickup_a"
+      },
+      {
+        "id": "drop_a"
+      },
+      {
+        "id": "pickup_b"
+      },
+      {
+        "id": "drop_b"
+      },
+      {
+        "id": "extra_scan_3"
+      },
+      {
+        "id": "extra_pick_3"
+      },
+      {
+        "id": "extra_drop_3"
+      },
+      {
+        "id": "wave2_scan_1"
+      },
+      {
+        "id": "wave2_scan_2"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "pad",
+        "to": "scan_a",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "scan_a",
+        "to": "scan_b",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "ground",
+        "to": "pickup_a",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "pickup_a",
+        "to": "drop_a",
+        "bidirectional": true,
+        "travel_time": 1,
+        "required_state": "zone_a_open"
+      },
+      {
+        "from": "ground",
+        "to": "pickup_b",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "pickup_b",
+        "to": "drop_b",
+        "bidirectional": true,
+        "travel_time": 1,
+        "required_state": "zone_b_open"
+      },
+      {
+        "from": "pad",
+        "to": "extra_scan_3",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "ground",
+        "to": "extra_pick_3",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_pick_3",
+        "to": "extra_drop_3",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "extra_service_3",
+        "required_state": "extra_clear_3"
+      },
+      {
+        "from": "pad",
+        "to": "wave2_scan_1",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "pad",
+        "to": "wave2_scan_2",
+        "bidirectional": true,
+        "travel_time": 4
+      },
+      {
+        "from": "ground",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_3",
+        "required_state": "wave2_state_a_3"
+      },
+      {
+        "from": "ground",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_3",
+        "required_state": "wave2_state_b_3"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "extra_service_3",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_service_3",
+      "type": "critical_section"
+    }
+  ]
+}

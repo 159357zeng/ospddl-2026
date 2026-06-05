@@ -1,0 +1,251 @@
+{
+  "id": "map_004",
+  "tier": "deadlock",
+  "description": "deadlock environment map for deadlock_case_004",
+  "map": {
+    "nodes": [
+      {
+        "id": "home_1"
+      },
+      {
+        "id": "home_2"
+      },
+      {
+        "id": "home_3"
+      },
+      {
+        "id": "airlock"
+      },
+      {
+        "id": "storage_1"
+      },
+      {
+        "id": "storage_2"
+      },
+      {
+        "id": "storage_3"
+      },
+      {
+        "id": "drop"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_lock"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_lock"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_lock"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_lock"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_lock"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "home_1",
+        "to": "airlock",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "airlock"
+      },
+      {
+        "from": "home_2",
+        "to": "airlock",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "airlock"
+      },
+      {
+        "from": "home_3",
+        "to": "airlock",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "airlock"
+      },
+      {
+        "from": "airlock",
+        "to": "storage_1",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "airlock",
+        "to": "storage_2",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "airlock",
+        "to": "storage_3",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "storage_1",
+        "to": "drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "storage_2",
+        "to": "drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "storage_3",
+        "to": "drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "home_3",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_4"
+      },
+      {
+        "from": "extra_1_lock",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_4"
+      },
+      {
+        "from": "home_1",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_4"
+      },
+      {
+        "from": "extra_2_lock",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_4"
+      },
+      {
+        "from": "home_3",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_4"
+      },
+      {
+        "from": "wave2_1_lock",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_4"
+      },
+      {
+        "from": "home_1",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_lock",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_4"
+      },
+      {
+        "from": "wave2_2_lock",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_4"
+      },
+      {
+        "from": "home_2",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_4"
+      },
+      {
+        "from": "wave2_3_lock",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_4"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "airlock",
+      "type": "critical_section"
+    },
+    {
+      "id": "extra_gate_4",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_lock_4",
+      "type": "critical_section"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "map_001",
+  "tier": "heterogeneous",
+  "description": "heterogeneous environment map for heterogeneous_case_001",
+  "map": {
+    "nodes": [
+      {
+        "id": "drone_pad"
+      },
+      {
+        "id": "scan_tower"
+      },
+      {
+        "id": "ground_home"
+      },
+      {
+        "id": "gate_w"
+      },
+      {
+        "id": "gate_e"
+      },
+      {
+        "id": "loading"
+      },
+      {
+        "id": "service"
+      },
+      {
+        "id": "extra_scan_1"
+      },
+      {
+        "id": "extra_pick_1"
+      },
+      {
+        "id": "extra_drop_1"
+      },
+      {
+        "id": "wave2_scan_1"
+      },
+      {
+        "id": "wave2_scan_2"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "drone_pad",
+        "to": "scan_tower",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "ground_home",
+        "to": "loading",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "loading",
+        "to": "gate_w",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "gate_w",
+        "to": "gate_e",
+        "bidirectional": true,
+        "travel_time": 1,
+        "required_state": "gate_open",
+        "resource": "gate_lane"
+      },
+      {
+        "from": "gate_e",
+        "to": "service",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "drone_pad",
+        "to": "extra_scan_1",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "ground_home",
+        "to": "extra_pick_1",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_pick_1",
+        "to": "extra_drop_1",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "extra_service_1",
+        "required_state": "extra_clear_1"
+      },
+      {
+        "from": "drone_pad",
+        "to": "wave2_scan_1",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "drone_pad",
+        "to": "wave2_scan_2",
+        "bidirectional": true,
+        "travel_time": 4
+      },
+      {
+        "from": "ground_home",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_1",
+        "required_state": "wave2_state_a_1"
+      },
+      {
+        "from": "ground_home",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_1",
+        "required_state": "wave2_state_b_1"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "gate_lane",
+      "type": "critical_section"
+    },
+    {
+      "id": "extra_service_1",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_service_1",
+      "type": "critical_section"
+    }
+  ]
+}

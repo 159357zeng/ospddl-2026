@@ -1,0 +1,11 @@
+name: ospddl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytest
+  - pyyaml
+  - networkx
+  - pip
+  - pip:
+      - pydantic>=2,<3

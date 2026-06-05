@@ -1,0 +1,106 @@
+{
+  "id": "heterogeneous_case_001",
+  "tier": "heterogeneous",
+  "scenario": "map_001",
+  "par_makespan": 8,
+  "ideal_action_count": 16,
+  "initial_state": {
+    "gate_open": false,
+    "extra_clear_1": false,
+    "wave2_state_a_1": false,
+    "wave2_state_b_1": false
+  },
+  "robots": [
+    {
+      "id": "drone_1",
+      "start": "drone_pad",
+      "capabilities": [
+        "scan"
+      ]
+    },
+    {
+      "id": "ground_1",
+      "start": "ground_home",
+      "capabilities": [
+        "carry",
+        "bulk",
+        "precision",
+        "sterile"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "scan_gate",
+      "type": "scan",
+      "location": "scan_tower",
+      "required_capability": "scan",
+      "sets_state": "gate_open"
+    },
+    {
+      "id": "deliver_service",
+      "type": "deliver",
+      "item": "kit",
+      "pickup": "loading",
+      "dropoff": "service",
+      "required_capability": "bulk",
+      "preconditions": [
+        "gate_open"
+      ]
+    },
+    {
+      "id": "extra_scan_1",
+      "type": "scan",
+      "location": "extra_scan_1",
+      "required_capability": "scan",
+      "sets_state": "extra_clear_1"
+    },
+    {
+      "id": "extra_delivery_1",
+      "type": "deliver",
+      "item": "extra_item_1",
+      "pickup": "extra_pick_1",
+      "dropoff": "extra_drop_1",
+      "required_capability": "precision",
+      "preconditions": [
+        "extra_clear_1"
+      ]
+    },
+    {
+      "id": "wave2_scan_1",
+      "type": "scan",
+      "location": "wave2_scan_1",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_a_1"
+    },
+    {
+      "id": "wave2_scan_2",
+      "type": "scan",
+      "location": "wave2_scan_2",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_b_1"
+    },
+    {
+      "id": "wave2_delivery_1",
+      "type": "deliver",
+      "item": "wave2_item_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "sterile",
+      "preconditions": [
+        "wave2_state_a_1"
+      ]
+    },
+    {
+      "id": "wave2_delivery_2",
+      "type": "deliver",
+      "item": "wave2_item_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "precision",
+      "preconditions": [
+        "wave2_state_b_1"
+      ]
+    }
+  ]
+}

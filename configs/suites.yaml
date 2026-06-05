@@ -1,0 +1,7 @@
+tiers:
+  basic:
+    description: 基础并发调度，重点考察多机器人任务分配、路径选择和 makespan 优化。
+  deadlock:
+    description: 死锁与临界区场景，重点考察窄通道、共享资源、互斥占用和等待策略。
+  heterogeneous:
+    description: 异构协同场景，重点考察不同机器人能力之间的前置依赖和时序同步。

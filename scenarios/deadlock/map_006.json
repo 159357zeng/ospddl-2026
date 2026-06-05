@@ -1,0 +1,286 @@
+{
+  "id": "map_006",
+  "tier": "deadlock",
+  "description": "Two one-lane bridges with three robots and asymmetric delivery demand.",
+  "map": {
+    "nodes": [
+      {
+        "id": "west_home"
+      },
+      {
+        "id": "east_home"
+      },
+      {
+        "id": "north_home"
+      },
+      {
+        "id": "w_pick"
+      },
+      {
+        "id": "e_pick"
+      },
+      {
+        "id": "n_pick"
+      },
+      {
+        "id": "bridge_a_w"
+      },
+      {
+        "id": "bridge_a_e"
+      },
+      {
+        "id": "bridge_b_w"
+      },
+      {
+        "id": "bridge_b_e"
+      },
+      {
+        "id": "w_drop"
+      },
+      {
+        "id": "e_drop"
+      },
+      {
+        "id": "n_drop"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_lock"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_lock"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_lock"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_lock"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_lock"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "west_home",
+        "to": "w_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "w_pick",
+        "to": "bridge_a_w",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "bridge_a"
+      },
+      {
+        "from": "bridge_a_w",
+        "to": "bridge_a_e",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "bridge_a"
+      },
+      {
+        "from": "bridge_a_e",
+        "to": "e_drop",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "bridge_a"
+      },
+      {
+        "from": "east_home",
+        "to": "e_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "e_pick",
+        "to": "bridge_b_e",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "bridge_b"
+      },
+      {
+        "from": "bridge_b_e",
+        "to": "bridge_b_w",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "bridge_b"
+      },
+      {
+        "from": "bridge_b_w",
+        "to": "w_drop",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "bridge_b"
+      },
+      {
+        "from": "north_home",
+        "to": "n_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "n_pick",
+        "to": "bridge_a_w",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "bridge_a"
+      },
+      {
+        "from": "bridge_a_e",
+        "to": "n_drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "east_home",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_6"
+      },
+      {
+        "from": "extra_1_lock",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_6"
+      },
+      {
+        "from": "north_home",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_6"
+      },
+      {
+        "from": "extra_2_lock",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_6"
+      },
+      {
+        "from": "east_home",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_6"
+      },
+      {
+        "from": "wave2_1_lock",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_6"
+      },
+      {
+        "from": "north_home",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_lock",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_6"
+      },
+      {
+        "from": "wave2_2_lock",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_6"
+      },
+      {
+        "from": "west_home",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_6"
+      },
+      {
+        "from": "wave2_3_lock",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_6"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "bridge_a",
+      "type": "critical_section"
+    },
+    {
+      "id": "bridge_b",
+      "type": "critical_section"
+    },
+    {
+      "id": "extra_gate_6",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_lock_6",
+      "type": "critical_section"
+    }
+  ]
+}

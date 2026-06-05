@@ -1,0 +1,293 @@
+{
+  "id": "case_005_feasible_reference",
+  "scenario": "heterogeneous_case_005",
+  "description": "Feasible reference plan regenerated after second difficulty calibration.",
+  "actions": [
+    {
+      "time": 0,
+      "robot": "drone",
+      "action": "move",
+      "from": "pad",
+      "to": "tower",
+      "duration": 1
+    },
+    {
+      "time": 1,
+      "robot": "drone",
+      "action": "scan",
+      "task": "inspect_dock",
+      "duration": 1
+    },
+    {
+      "time": 2,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "dock_home",
+      "to": "dock_pick",
+      "duration": 1
+    },
+    {
+      "time": 3,
+      "robot": "dock_bot",
+      "action": "pickup",
+      "task": "dock_delivery",
+      "duration": 1
+    },
+    {
+      "time": 4,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "dock_pick",
+      "to": "dock_drop",
+      "duration": 2
+    },
+    {
+      "time": 6,
+      "robot": "dock_bot",
+      "action": "drop",
+      "task": "dock_delivery",
+      "duration": 1
+    },
+    {
+      "time": 7,
+      "robot": "cart_bot",
+      "action": "move",
+      "from": "cart_home",
+      "to": "cart_pick",
+      "duration": 1
+    },
+    {
+      "time": 8,
+      "robot": "cart_bot",
+      "action": "pickup",
+      "task": "cart_delivery",
+      "duration": 1
+    },
+    {
+      "time": 9,
+      "robot": "cart_bot",
+      "action": "move",
+      "from": "cart_pick",
+      "to": "cart_drop",
+      "duration": 2
+    },
+    {
+      "time": 11,
+      "robot": "cart_bot",
+      "action": "drop",
+      "task": "cart_delivery",
+      "duration": 1
+    },
+    {
+      "time": 12,
+      "robot": "drone",
+      "action": "move",
+      "from": "tower",
+      "to": "pad",
+      "duration": 1
+    },
+    {
+      "time": 13,
+      "robot": "drone",
+      "action": "move",
+      "from": "pad",
+      "to": "extra_scan_5",
+      "duration": 2
+    },
+    {
+      "time": 15,
+      "robot": "drone",
+      "action": "scan",
+      "task": "extra_scan_5",
+      "duration": 1
+    },
+    {
+      "time": 16,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "dock_drop",
+      "to": "dock_pick",
+      "duration": 2
+    },
+    {
+      "time": 18,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "dock_pick",
+      "to": "dock_home",
+      "duration": 1
+    },
+    {
+      "time": 19,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "dock_home",
+      "to": "extra_pick_5",
+      "duration": 2
+    },
+    {
+      "time": 21,
+      "robot": "dock_bot",
+      "action": "pickup",
+      "task": "extra_delivery_5",
+      "duration": 1
+    },
+    {
+      "time": 22,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "extra_pick_5",
+      "to": "extra_drop_5",
+      "duration": 3,
+      "resource": "extra_service_5"
+    },
+    {
+      "time": 25,
+      "robot": "dock_bot",
+      "action": "drop",
+      "task": "extra_delivery_5",
+      "duration": 1
+    },
+    {
+      "time": 26,
+      "robot": "drone",
+      "action": "move",
+      "from": "extra_scan_5",
+      "to": "pad",
+      "duration": 2
+    },
+    {
+      "time": 28,
+      "robot": "drone",
+      "action": "move",
+      "from": "pad",
+      "to": "wave2_scan_1",
+      "duration": 3
+    },
+    {
+      "time": 31,
+      "robot": "drone",
+      "action": "scan",
+      "task": "wave2_scan_1",
+      "duration": 1
+    },
+    {
+      "time": 32,
+      "robot": "drone",
+      "action": "move",
+      "from": "wave2_scan_1",
+      "to": "pad",
+      "duration": 3
+    },
+    {
+      "time": 35,
+      "robot": "drone",
+      "action": "move",
+      "from": "pad",
+      "to": "wave2_scan_2",
+      "duration": 4
+    },
+    {
+      "time": 39,
+      "robot": "drone",
+      "action": "scan",
+      "task": "wave2_scan_2",
+      "duration": 1
+    },
+    {
+      "time": 40,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "extra_drop_5",
+      "to": "extra_pick_5",
+      "duration": 3,
+      "resource": "extra_service_5"
+    },
+    {
+      "time": 43,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "extra_pick_5",
+      "to": "dock_home",
+      "duration": 2
+    },
+    {
+      "time": 45,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "dock_home",
+      "to": "wave2_1_pick",
+      "duration": 2
+    },
+    {
+      "time": 47,
+      "robot": "dock_bot",
+      "action": "pickup",
+      "task": "wave2_delivery_1",
+      "duration": 1
+    },
+    {
+      "time": 48,
+      "robot": "dock_bot",
+      "action": "move",
+      "from": "wave2_1_pick",
+      "to": "wave2_1_drop",
+      "duration": 3,
+      "resource": "wave2_service_5"
+    },
+    {
+      "time": 51,
+      "robot": "dock_bot",
+      "action": "drop",
+      "task": "wave2_delivery_1",
+      "duration": 1
+    },
+    {
+      "time": 52,
+      "robot": "cart_bot",
+      "action": "move",
+      "from": "cart_drop",
+      "to": "cart_pick",
+      "duration": 2
+    },
+    {
+      "time": 54,
+      "robot": "cart_bot",
+      "action": "move",
+      "from": "cart_pick",
+      "to": "cart_home",
+      "duration": 1
+    },
+    {
+      "time": 55,
+      "robot": "cart_bot",
+      "action": "move",
+      "from": "cart_home",
+      "to": "wave2_2_pick",
+      "duration": 2
+    },
+    {
+      "time": 57,
+      "robot": "cart_bot",
+      "action": "pickup",
+      "task": "wave2_delivery_2",
+      "duration": 1
+    },
+    {
+      "time": 58,
+      "robot": "cart_bot",
+      "action": "move",
+      "from": "wave2_2_pick",
+      "to": "wave2_2_drop",
+      "duration": 3,
+      "resource": "wave2_service_5"
+    },
+    {
+      "time": 61,
+      "robot": "cart_bot",
+      "action": "drop",
+      "task": "wave2_delivery_2",
+      "duration": 1
+    }
+  ]
+}

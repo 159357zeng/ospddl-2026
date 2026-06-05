@@ -1,0 +1,12 @@
+{
+  "id": "heterogeneous_missing_scan",
+  "scenario": "heterogeneous_case_001",
+  "actions": [
+    {"time": 0, "robot": "ground_1", "action": "move", "from": "ground_home", "to": "loading", "duration": 1},
+    {"time": 1, "robot": "ground_1", "action": "pickup", "task": "deliver_service", "duration": 1},
+    {"time": 2, "robot": "ground_1", "action": "move", "from": "loading", "to": "gate_w", "duration": 1},
+    {"time": 3, "robot": "ground_1", "action": "move", "from": "gate_w", "to": "gate_e", "duration": 1, "resource": "gate_lane"},
+    {"time": 4, "robot": "ground_1", "action": "move", "from": "gate_e", "to": "service", "duration": 1},
+    {"time": 5, "robot": "ground_1", "action": "drop", "task": "deliver_service", "duration": 1}
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "map_001",
+  "tier": "deadlock",
+  "description": "deadlock environment map for deadlock_case_001",
+  "map": {
+    "nodes": [
+      {
+        "id": "west"
+      },
+      {
+        "id": "corridor_w"
+      },
+      {
+        "id": "corridor_e"
+      },
+      {
+        "id": "east"
+      },
+      {
+        "id": "north_parking"
+      },
+      {
+        "id": "south_parking"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_lock"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_lock"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_lock"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_lock"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_lock"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "west",
+        "to": "corridor_w",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "single_lane"
+      },
+      {
+        "from": "corridor_w",
+        "to": "corridor_e",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "single_lane"
+      },
+      {
+        "from": "corridor_e",
+        "to": "east",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "single_lane"
+      },
+      {
+        "from": "north_parking",
+        "to": "west",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "south_parking",
+        "to": "east",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "north_parking",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_1"
+      },
+      {
+        "from": "extra_1_lock",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_1"
+      },
+      {
+        "from": "south_parking",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_1"
+      },
+      {
+        "from": "extra_2_lock",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_1"
+      },
+      {
+        "from": "north_parking",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_1"
+      },
+      {
+        "from": "wave2_1_lock",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_1"
+      },
+      {
+        "from": "south_parking",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_lock",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_1"
+      },
+      {
+        "from": "wave2_2_lock",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_1"
+      },
+      {
+        "from": "north_parking",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_1"
+      },
+      {
+        "from": "wave2_3_lock",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_1"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "single_lane",
+      "type": "critical_section"
+    },
+    {
+      "id": "extra_gate_1",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_lock_1",
+      "type": "critical_section"
+    }
+  ]
+}

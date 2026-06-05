@@ -1,0 +1,300 @@
+{
+  "id": "map_007",
+  "tier": "deadlock",
+  "description": "Airlock plus charger queue with four robots and shared final access resources.",
+  "map": {
+    "nodes": [
+      {
+        "id": "home_a"
+      },
+      {
+        "id": "home_b"
+      },
+      {
+        "id": "home_c"
+      },
+      {
+        "id": "home_d"
+      },
+      {
+        "id": "airlock"
+      },
+      {
+        "id": "charger"
+      },
+      {
+        "id": "pallet_a"
+      },
+      {
+        "id": "pallet_b"
+      },
+      {
+        "id": "pallet_c"
+      },
+      {
+        "id": "pallet_d"
+      },
+      {
+        "id": "drop_a"
+      },
+      {
+        "id": "drop_b"
+      },
+      {
+        "id": "drop_c"
+      },
+      {
+        "id": "drop_d"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_lock"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_lock"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_lock"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_lock"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_lock"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "home_a",
+        "to": "airlock",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "airlock"
+      },
+      {
+        "from": "home_b",
+        "to": "airlock",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "airlock"
+      },
+      {
+        "from": "home_c",
+        "to": "charger",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "charger_entry"
+      },
+      {
+        "from": "home_d",
+        "to": "charger",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "charger_entry"
+      },
+      {
+        "from": "airlock",
+        "to": "pallet_a",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "airlock",
+        "to": "pallet_b",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "charger",
+        "to": "pallet_c",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "charger",
+        "to": "pallet_d",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "pallet_a",
+        "to": "drop_a",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "exit_lane"
+      },
+      {
+        "from": "pallet_b",
+        "to": "drop_b",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "exit_lane"
+      },
+      {
+        "from": "pallet_c",
+        "to": "drop_c",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "exit_lane"
+      },
+      {
+        "from": "pallet_d",
+        "to": "drop_d",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "exit_lane"
+      },
+      {
+        "from": "home_a",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_7"
+      },
+      {
+        "from": "extra_1_lock",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_7"
+      },
+      {
+        "from": "home_b",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_7"
+      },
+      {
+        "from": "extra_2_lock",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_7"
+      },
+      {
+        "from": "home_a",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_7"
+      },
+      {
+        "from": "wave2_1_lock",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_7"
+      },
+      {
+        "from": "home_b",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_lock",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_7"
+      },
+      {
+        "from": "wave2_2_lock",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_7"
+      },
+      {
+        "from": "home_c",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_7"
+      },
+      {
+        "from": "wave2_3_lock",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_7"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "airlock",
+      "type": "critical_section"
+    },
+    {
+      "id": "charger_entry",
+      "type": "critical_section"
+    },
+    {
+      "id": "exit_lane",
+      "type": "critical_section"
+    },
+    {
+      "id": "extra_gate_7",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_lock_7",
+      "type": "critical_section"
+    }
+  ]
+}

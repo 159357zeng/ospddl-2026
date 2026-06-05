@@ -1,0 +1,241 @@
+{
+  "id": "map_003",
+  "tier": "deadlock",
+  "description": "deadlock environment map for deadlock_case_003",
+  "map": {
+    "nodes": [
+      {
+        "id": "entry_a"
+      },
+      {
+        "id": "entry_b"
+      },
+      {
+        "id": "lock_1"
+      },
+      {
+        "id": "lock_2"
+      },
+      {
+        "id": "yard_a"
+      },
+      {
+        "id": "yard_b"
+      },
+      {
+        "id": "exit_a"
+      },
+      {
+        "id": "exit_b"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_lock"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_lock"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_lock"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_lock"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_lock"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "entry_a",
+        "to": "lock_1",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "tunnel"
+      },
+      {
+        "from": "lock_1",
+        "to": "lock_2",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "tunnel"
+      },
+      {
+        "from": "lock_2",
+        "to": "exit_b",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "tunnel"
+      },
+      {
+        "from": "entry_b",
+        "to": "lock_2",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "tunnel"
+      },
+      {
+        "from": "lock_1",
+        "to": "exit_a",
+        "bidirectional": true,
+        "travel_time": 1,
+        "resource": "tunnel"
+      },
+      {
+        "from": "yard_a",
+        "to": "entry_a",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "yard_b",
+        "to": "entry_b",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "yard_a",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_3"
+      },
+      {
+        "from": "extra_1_lock",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_3"
+      },
+      {
+        "from": "yard_b",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_3"
+      },
+      {
+        "from": "extra_2_lock",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "extra_gate_3"
+      },
+      {
+        "from": "yard_a",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_3"
+      },
+      {
+        "from": "wave2_1_lock",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_3"
+      },
+      {
+        "from": "yard_b",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_lock",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_lock_3"
+      },
+      {
+        "from": "wave2_2_lock",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_3"
+      },
+      {
+        "from": "yard_a",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_lock",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_3"
+      },
+      {
+        "from": "wave2_3_lock",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "resource": "wave2_lock_3"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "tunnel",
+      "type": "critical_section"
+    },
+    {
+      "id": "extra_gate_3",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_lock_3",
+      "type": "critical_section"
+    }
+  ]
+}

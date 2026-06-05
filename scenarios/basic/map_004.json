@@ -1,0 +1,222 @@
+{
+  "id": "map_004",
+  "tier": "basic",
+  "description": "basic environment map for basic_case_004",
+  "map": {
+    "nodes": [
+      {
+        "id": "north_base"
+      },
+      {
+        "id": "south_base"
+      },
+      {
+        "id": "n1"
+      },
+      {
+        "id": "n2"
+      },
+      {
+        "id": "s1"
+      },
+      {
+        "id": "s2"
+      },
+      {
+        "id": "mid"
+      },
+      {
+        "id": "final_n"
+      },
+      {
+        "id": "final_s"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_mid"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_mid"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_mid"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_mid"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_mid"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "north_base",
+        "to": "n1",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "south_base",
+        "to": "s1",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "s1",
+        "to": "s2",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "n2",
+        "to": "mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "s2",
+        "to": "mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "mid",
+        "to": "final_n",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "mid",
+        "to": "final_s",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "south_base",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_mid",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "north_base",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_mid",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "south_base",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_mid",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "north_base",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_mid",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "south_base",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_3_mid",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 3
+      }
+    ]
+  },
+  "resources": []
+}

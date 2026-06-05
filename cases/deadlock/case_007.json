@@ -1,0 +1,121 @@
+{
+  "id": "deadlock_case_007",
+  "tier": "deadlock",
+  "scenario": "map_007",
+  "par_makespan": 9,
+  "ideal_action_count": 18,
+  "initial_state": {},
+  "robots": [
+    {
+      "id": "bot_a",
+      "start": "home_a",
+      "capabilities": [
+        "carry",
+        "precision",
+        "fragile",
+        "hazmat",
+        "secure"
+      ]
+    },
+    {
+      "id": "bot_b",
+      "start": "home_b",
+      "capabilities": [
+        "carry",
+        "precision",
+        "hazmat"
+      ]
+    },
+    {
+      "id": "bot_c",
+      "start": "home_c",
+      "capabilities": [
+        "carry",
+        "bulk",
+        "cold",
+        "precision"
+      ]
+    },
+    {
+      "id": "bot_d",
+      "start": "home_d",
+      "capabilities": [
+        "carry"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "move_a",
+      "type": "deliver",
+      "item": "pallet_a",
+      "pickup": "pallet_a",
+      "dropoff": "drop_a",
+      "required_capability": "precision"
+    },
+    {
+      "id": "move_b",
+      "type": "deliver",
+      "item": "pallet_b",
+      "pickup": "pallet_b",
+      "dropoff": "drop_b",
+      "required_capability": "fragile"
+    },
+    {
+      "id": "move_c",
+      "type": "deliver",
+      "item": "pallet_c",
+      "pickup": "pallet_c",
+      "dropoff": "drop_c",
+      "required_capability": "bulk"
+    },
+    {
+      "id": "move_d",
+      "type": "deliver",
+      "item": "pallet_d",
+      "pickup": "pallet_d",
+      "dropoff": "drop_d",
+      "required_capability": "cold"
+    },
+    {
+      "id": "extra_gate_job_1",
+      "type": "deliver",
+      "item": "extra_gate_pkg_1",
+      "pickup": "extra_1_pick",
+      "dropoff": "extra_1_drop",
+      "required_capability": "hazmat"
+    },
+    {
+      "id": "extra_gate_job_2",
+      "type": "deliver",
+      "item": "extra_gate_pkg_2",
+      "pickup": "extra_2_pick",
+      "dropoff": "extra_2_drop",
+      "required_capability": "precision"
+    },
+    {
+      "id": "wave2_lock_job_1",
+      "type": "deliver",
+      "item": "wave2_lock_pkg_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "secure"
+    },
+    {
+      "id": "wave2_lock_job_2",
+      "type": "deliver",
+      "item": "wave2_lock_pkg_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "hazmat"
+    },
+    {
+      "id": "wave2_lock_job_3",
+      "type": "deliver",
+      "item": "wave2_lock_pkg_3",
+      "pickup": "wave2_3_pick",
+      "dropoff": "wave2_3_drop",
+      "required_capability": "precision"
+    }
+  ]
+}

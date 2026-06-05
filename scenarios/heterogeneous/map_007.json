@@ -1,0 +1,193 @@
+{
+  "id": "map_007",
+  "tier": "heterogeneous",
+  "description": "Heavy/light split with inspection dependency and shared service corridor.",
+  "map": {
+    "nodes": [
+      {
+        "id": "uav_pad"
+      },
+      {
+        "id": "inspection_tower"
+      },
+      {
+        "id": "fork_home"
+      },
+      {
+        "id": "runner_home"
+      },
+      {
+        "id": "cart_home"
+      },
+      {
+        "id": "heavy_pick"
+      },
+      {
+        "id": "heavy_drop"
+      },
+      {
+        "id": "light_pick"
+      },
+      {
+        "id": "light_drop"
+      },
+      {
+        "id": "cart_pick"
+      },
+      {
+        "id": "cart_drop"
+      },
+      {
+        "id": "extra_scan_7"
+      },
+      {
+        "id": "extra_pick_7"
+      },
+      {
+        "id": "extra_drop_7"
+      },
+      {
+        "id": "wave2_scan_1"
+      },
+      {
+        "id": "wave2_scan_2"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "uav_pad",
+        "to": "inspection_tower",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "fork_home",
+        "to": "heavy_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "heavy_pick",
+        "to": "heavy_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "required_state": "inspection_passed",
+        "resource": "service_corridor"
+      },
+      {
+        "from": "runner_home",
+        "to": "light_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "light_pick",
+        "to": "light_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "required_state": "inspection_passed",
+        "resource": "service_corridor"
+      },
+      {
+        "from": "cart_home",
+        "to": "cart_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "cart_pick",
+        "to": "cart_drop",
+        "bidirectional": true,
+        "travel_time": 2,
+        "required_state": "inspection_passed",
+        "resource": "service_corridor"
+      },
+      {
+        "from": "uav_pad",
+        "to": "extra_scan_7",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "fork_home",
+        "to": "extra_pick_7",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_pick_7",
+        "to": "extra_drop_7",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "extra_service_7",
+        "required_state": "extra_clear_7"
+      },
+      {
+        "from": "uav_pad",
+        "to": "wave2_scan_1",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "uav_pad",
+        "to": "wave2_scan_2",
+        "bidirectional": true,
+        "travel_time": 4
+      },
+      {
+        "from": "cart_home",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_7",
+        "required_state": "wave2_state_a_7"
+      },
+      {
+        "from": "fork_home",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_7",
+        "required_state": "wave2_state_b_7"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "service_corridor",
+      "type": "critical_section"
+    },
+    {
+      "id": "extra_service_7",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_service_7",
+      "type": "critical_section"
+    }
+  ]
+}

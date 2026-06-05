@@ -1,0 +1,161 @@
+{
+  "id": "map_002",
+  "tier": "heterogeneous",
+  "description": "heterogeneous environment map for heterogeneous_case_002",
+  "map": {
+    "nodes": [
+      {
+        "id": "pad"
+      },
+      {
+        "id": "roof_marker"
+      },
+      {
+        "id": "yard"
+      },
+      {
+        "id": "left_pick"
+      },
+      {
+        "id": "left_drop"
+      },
+      {
+        "id": "right_pick"
+      },
+      {
+        "id": "right_drop"
+      },
+      {
+        "id": "extra_scan_2"
+      },
+      {
+        "id": "extra_pick_2"
+      },
+      {
+        "id": "extra_drop_2"
+      },
+      {
+        "id": "wave2_scan_1"
+      },
+      {
+        "id": "wave2_scan_2"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "pad",
+        "to": "roof_marker",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "yard",
+        "to": "left_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "left_pick",
+        "to": "left_drop",
+        "bidirectional": true,
+        "travel_time": 1,
+        "required_state": "roof_cleared"
+      },
+      {
+        "from": "yard",
+        "to": "right_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "right_pick",
+        "to": "right_drop",
+        "bidirectional": true,
+        "travel_time": 1,
+        "required_state": "roof_cleared"
+      },
+      {
+        "from": "pad",
+        "to": "extra_scan_2",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "yard",
+        "to": "extra_pick_2",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_pick_2",
+        "to": "extra_drop_2",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "extra_service_2",
+        "required_state": "extra_clear_2"
+      },
+      {
+        "from": "pad",
+        "to": "wave2_scan_1",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "pad",
+        "to": "wave2_scan_2",
+        "bidirectional": true,
+        "travel_time": 4
+      },
+      {
+        "from": "yard",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_2",
+        "required_state": "wave2_state_a_2"
+      },
+      {
+        "from": "yard",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3,
+        "resource": "wave2_service_2",
+        "required_state": "wave2_state_b_2"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "extra_service_2",
+      "type": "critical_section"
+    },
+    {
+      "id": "wave2_service_2",
+      "type": "critical_section"
+    }
+  ]
+}

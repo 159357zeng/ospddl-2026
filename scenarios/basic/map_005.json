@@ -1,0 +1,297 @@
+{
+  "id": "map_005",
+  "tier": "basic",
+  "description": "basic environment map for basic_case_005",
+  "map": {
+    "nodes": [
+      {
+        "id": "base"
+      },
+      {
+        "id": "base_a"
+      },
+      {
+        "id": "base_b"
+      },
+      {
+        "id": "base_c"
+      },
+      {
+        "id": "a_pick"
+      },
+      {
+        "id": "a_drop"
+      },
+      {
+        "id": "b_pick"
+      },
+      {
+        "id": "b_drop"
+      },
+      {
+        "id": "c_pick"
+      },
+      {
+        "id": "c_drop"
+      },
+      {
+        "id": "d_pick"
+      },
+      {
+        "id": "d_drop"
+      },
+      {
+        "id": "e_pick"
+      },
+      {
+        "id": "e_drop"
+      },
+      {
+        "id": "extra_1_pick"
+      },
+      {
+        "id": "extra_1_mid"
+      },
+      {
+        "id": "extra_1_drop"
+      },
+      {
+        "id": "extra_2_pick"
+      },
+      {
+        "id": "extra_2_mid"
+      },
+      {
+        "id": "extra_2_drop"
+      },
+      {
+        "id": "wave2_1_pick"
+      },
+      {
+        "id": "wave2_1_mid"
+      },
+      {
+        "id": "wave2_1_drop"
+      },
+      {
+        "id": "wave2_2_pick"
+      },
+      {
+        "id": "wave2_2_mid"
+      },
+      {
+        "id": "wave2_2_drop"
+      },
+      {
+        "id": "wave2_3_pick"
+      },
+      {
+        "id": "wave2_3_mid"
+      },
+      {
+        "id": "wave2_3_drop"
+      }
+    ],
+    "edges": [
+      {
+        "from": "base",
+        "to": "a_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "a_pick",
+        "to": "a_drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base",
+        "to": "b_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "b_pick",
+        "to": "b_drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base",
+        "to": "c_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "c_pick",
+        "to": "c_drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base",
+        "to": "d_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "d_pick",
+        "to": "d_drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base",
+        "to": "e_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "e_pick",
+        "to": "e_drop",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_a",
+        "to": "base",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_b",
+        "to": "base",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_c",
+        "to": "base",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_a",
+        "to": "a_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_a",
+        "to": "d_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_b",
+        "to": "b_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_b",
+        "to": "e_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_c",
+        "to": "c_pick",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "base_a",
+        "to": "extra_1_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_1_pick",
+        "to": "extra_1_mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_1_mid",
+        "to": "extra_1_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "base_b",
+        "to": "extra_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "extra_2_pick",
+        "to": "extra_2_mid",
+        "bidirectional": true,
+        "travel_time": 1
+      },
+      {
+        "from": "extra_2_mid",
+        "to": "extra_2_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "base_a",
+        "to": "wave2_1_pick",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "wave2_1_pick",
+        "to": "wave2_1_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_1_mid",
+        "to": "wave2_1_drop",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "base_b",
+        "to": "wave2_2_pick",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_pick",
+        "to": "wave2_2_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_2_mid",
+        "to": "wave2_2_drop",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "base_c",
+        "to": "wave2_3_pick",
+        "bidirectional": true,
+        "travel_time": 3
+      },
+      {
+        "from": "wave2_3_pick",
+        "to": "wave2_3_mid",
+        "bidirectional": true,
+        "travel_time": 2
+      },
+      {
+        "from": "wave2_3_mid",
+        "to": "wave2_3_drop",
+        "bidirectional": true,
+        "travel_time": 3
+      }
+    ]
+  },
+  "resources": []
+}

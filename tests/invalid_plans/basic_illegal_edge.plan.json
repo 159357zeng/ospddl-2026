@@ -1,0 +1,7 @@
+{
+  "id": "basic_illegal_edge",
+  "scenario": "basic_case_001",
+  "actions": [
+    {"time": 0, "robot": "bot_a", "action": "move", "from": "depot_a", "to": "drop_a", "duration": 1}
+  ]
+}

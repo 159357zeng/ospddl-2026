@@ -1,0 +1,8 @@
+{
+  "id": "basic_node_collision",
+  "scenario": "basic_case_001",
+  "actions": [
+    {"time": 0, "robot": "bot_a", "action": "move", "from": "depot_a", "to": "shelf_a", "duration": 1},
+    {"time": 0, "robot": "bot_b", "action": "move", "from": "depot_b", "to": "shelf_b", "duration": 1}
+  ]
+}

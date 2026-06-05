@@ -1,0 +1,98 @@
+{
+  "id": "basic_case_002",
+  "tier": "basic",
+  "scenario": "map_002",
+  "par_makespan": 8,
+  "ideal_action_count": 16,
+  "initial_state": {},
+  "robots": [
+    {
+      "id": "bot_hub",
+      "start": "hub",
+      "capabilities": [
+        "carry",
+        "cold",
+        "precision",
+        "fragile",
+        "bulk",
+        "oversize"
+      ]
+    },
+    {
+      "id": "bot_aux",
+      "start": "parking",
+      "capabilities": [
+        "carry",
+        "fragile",
+        "sterile",
+        "priority"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "deliver_a",
+      "type": "deliver",
+      "item": "pkg_a",
+      "pickup": "a1",
+      "dropoff": "a2",
+      "required_capability": "cold"
+    },
+    {
+      "id": "deliver_b",
+      "type": "deliver",
+      "item": "pkg_b",
+      "pickup": "b1",
+      "dropoff": "b2",
+      "required_capability": "precision"
+    },
+    {
+      "id": "deliver_c",
+      "type": "deliver",
+      "item": "pkg_c",
+      "pickup": "c1",
+      "dropoff": "c2",
+      "required_capability": "fragile"
+    },
+    {
+      "id": "extra_job_1",
+      "type": "deliver",
+      "item": "extra_pkg_1",
+      "pickup": "extra_1_pick",
+      "dropoff": "extra_1_drop",
+      "required_capability": "fragile"
+    },
+    {
+      "id": "extra_job_2",
+      "type": "deliver",
+      "item": "extra_pkg_2",
+      "pickup": "extra_2_pick",
+      "dropoff": "extra_2_drop",
+      "required_capability": "bulk"
+    },
+    {
+      "id": "wave2_job_1",
+      "type": "deliver",
+      "item": "wave2_pkg_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "sterile"
+    },
+    {
+      "id": "wave2_job_2",
+      "type": "deliver",
+      "item": "wave2_pkg_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "oversize"
+    },
+    {
+      "id": "wave2_job_3",
+      "type": "deliver",
+      "item": "wave2_pkg_3",
+      "pickup": "wave2_3_pick",
+      "dropoff": "wave2_3_drop",
+      "required_capability": "priority"
+    }
+  ]
+}

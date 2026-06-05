@@ -1,0 +1,126 @@
+{
+  "id": "heterogeneous_case_005",
+  "tier": "heterogeneous",
+  "scenario": "map_005",
+  "par_makespan": 9,
+  "ideal_action_count": 18,
+  "initial_state": {
+    "dock_clear": false,
+    "extra_clear_5": false,
+    "wave2_state_a_5": false,
+    "wave2_state_b_5": false
+  },
+  "robots": [
+    {
+      "id": "drone",
+      "start": "pad",
+      "capabilities": [
+        "scan"
+      ]
+    },
+    {
+      "id": "dock_bot",
+      "start": "dock_home",
+      "capabilities": [
+        "carry",
+        "bulk",
+        "precision",
+        "sterile"
+      ]
+    },
+    {
+      "id": "cart_bot",
+      "start": "cart_home",
+      "capabilities": [
+        "carry",
+        "cold",
+        "precision"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "inspect_dock",
+      "type": "scan",
+      "location": "tower",
+      "required_capability": "scan",
+      "sets_state": "dock_clear"
+    },
+    {
+      "id": "dock_delivery",
+      "type": "deliver",
+      "item": "dock_box",
+      "pickup": "dock_pick",
+      "dropoff": "dock_drop",
+      "required_capability": "bulk",
+      "preconditions": [
+        "dock_clear"
+      ]
+    },
+    {
+      "id": "cart_delivery",
+      "type": "deliver",
+      "item": "cart_box",
+      "pickup": "cart_pick",
+      "dropoff": "cart_drop",
+      "required_capability": "cold",
+      "preconditions": [
+        "dock_clear"
+      ]
+    },
+    {
+      "id": "extra_scan_5",
+      "type": "scan",
+      "location": "extra_scan_5",
+      "required_capability": "scan",
+      "sets_state": "extra_clear_5"
+    },
+    {
+      "id": "extra_delivery_5",
+      "type": "deliver",
+      "item": "extra_item_5",
+      "pickup": "extra_pick_5",
+      "dropoff": "extra_drop_5",
+      "required_capability": "precision",
+      "preconditions": [
+        "extra_clear_5"
+      ]
+    },
+    {
+      "id": "wave2_scan_1",
+      "type": "scan",
+      "location": "wave2_scan_1",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_a_5"
+    },
+    {
+      "id": "wave2_scan_2",
+      "type": "scan",
+      "location": "wave2_scan_2",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_b_5"
+    },
+    {
+      "id": "wave2_delivery_1",
+      "type": "deliver",
+      "item": "wave2_item_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "sterile",
+      "preconditions": [
+        "wave2_state_a_5"
+      ]
+    },
+    {
+      "id": "wave2_delivery_2",
+      "type": "deliver",
+      "item": "wave2_item_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "precision",
+      "preconditions": [
+        "wave2_state_b_5"
+      ]
+    }
+  ]
+}

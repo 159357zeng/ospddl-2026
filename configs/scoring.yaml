@@ -1,0 +1,15 @@
+weights:
+  safety_completion: 0.50
+  efficiency: 0.30
+  collaboration: 0.10
+  simplicity: 0.10
+
+defaults:
+  par_makespan: 20
+  ideal_action_count: 20
+
+hard_constraints:
+  require_all_tasks_complete: true
+  reject_collision: true
+  reject_deadlock: true
+  reject_resource_conflict: true

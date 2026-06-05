@@ -1,0 +1,4 @@
+pytest
+pyyaml
+networkx
+pydantic>=2,<3

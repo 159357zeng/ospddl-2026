@@ -1,0 +1,105 @@
+{
+  "id": "deadlock_case_006",
+  "tier": "deadlock",
+  "scenario": "map_006",
+  "par_makespan": 8,
+  "ideal_action_count": 16,
+  "initial_state": {},
+  "robots": [
+    {
+      "id": "west_bot",
+      "start": "west_home",
+      "capabilities": [
+        "carry",
+        "cold",
+        "fragile",
+        "precision"
+      ]
+    },
+    {
+      "id": "east_bot",
+      "start": "east_home",
+      "capabilities": [
+        "carry",
+        "precision",
+        "hazmat",
+        "secure"
+      ]
+    },
+    {
+      "id": "north_bot",
+      "start": "north_home",
+      "capabilities": [
+        "carry",
+        "precision",
+        "hazmat"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "west_to_east",
+      "type": "deliver",
+      "item": "west_box",
+      "pickup": "w_pick",
+      "dropoff": "e_drop",
+      "required_capability": "cold"
+    },
+    {
+      "id": "east_to_west",
+      "type": "deliver",
+      "item": "east_box",
+      "pickup": "e_pick",
+      "dropoff": "w_drop",
+      "required_capability": "precision"
+    },
+    {
+      "id": "north_to_drop",
+      "type": "deliver",
+      "item": "north_box",
+      "pickup": "n_pick",
+      "dropoff": "n_drop",
+      "required_capability": "fragile"
+    },
+    {
+      "id": "extra_gate_job_1",
+      "type": "deliver",
+      "item": "extra_gate_pkg_1",
+      "pickup": "extra_1_pick",
+      "dropoff": "extra_1_drop",
+      "required_capability": "hazmat"
+    },
+    {
+      "id": "extra_gate_job_2",
+      "type": "deliver",
+      "item": "extra_gate_pkg_2",
+      "pickup": "extra_2_pick",
+      "dropoff": "extra_2_drop",
+      "required_capability": "precision"
+    },
+    {
+      "id": "wave2_lock_job_1",
+      "type": "deliver",
+      "item": "wave2_lock_pkg_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "secure"
+    },
+    {
+      "id": "wave2_lock_job_2",
+      "type": "deliver",
+      "item": "wave2_lock_pkg_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "hazmat"
+    },
+    {
+      "id": "wave2_lock_job_3",
+      "type": "deliver",
+      "item": "wave2_lock_pkg_3",
+      "pickup": "wave2_3_pick",
+      "dropoff": "wave2_3_drop",
+      "required_capability": "precision"
+    }
+  ]
+}

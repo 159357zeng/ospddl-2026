@@ -1,0 +1,125 @@
+{
+  "id": "heterogeneous_case_003",
+  "tier": "heterogeneous",
+  "scenario": "map_003",
+  "par_makespan": 10,
+  "ideal_action_count": 20,
+  "initial_state": {
+    "zone_a_open": false,
+    "zone_b_open": false,
+    "extra_clear_3": false,
+    "wave2_state_a_3": false,
+    "wave2_state_b_3": false
+  },
+  "robots": [
+    {
+      "id": "drone",
+      "start": "pad",
+      "capabilities": [
+        "scan"
+      ]
+    },
+    {
+      "id": "carrier",
+      "start": "ground",
+      "capabilities": [
+        "carry",
+        "precision",
+        "fragile",
+        "sterile"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "scan_a",
+      "type": "scan",
+      "location": "scan_a",
+      "required_capability": "scan",
+      "sets_state": "zone_a_open"
+    },
+    {
+      "id": "deliver_a",
+      "type": "deliver",
+      "item": "box_a",
+      "pickup": "pickup_a",
+      "dropoff": "drop_a",
+      "required_capability": "precision",
+      "preconditions": [
+        "zone_a_open"
+      ]
+    },
+    {
+      "id": "scan_b",
+      "type": "scan",
+      "location": "scan_b",
+      "required_capability": "scan",
+      "sets_state": "zone_b_open"
+    },
+    {
+      "id": "deliver_b",
+      "type": "deliver",
+      "item": "box_b",
+      "pickup": "pickup_b",
+      "dropoff": "drop_b",
+      "required_capability": "fragile",
+      "preconditions": [
+        "zone_b_open"
+      ]
+    },
+    {
+      "id": "extra_scan_3",
+      "type": "scan",
+      "location": "extra_scan_3",
+      "required_capability": "scan",
+      "sets_state": "extra_clear_3"
+    },
+    {
+      "id": "extra_delivery_3",
+      "type": "deliver",
+      "item": "extra_item_3",
+      "pickup": "extra_pick_3",
+      "dropoff": "extra_drop_3",
+      "required_capability": "precision",
+      "preconditions": [
+        "extra_clear_3"
+      ]
+    },
+    {
+      "id": "wave2_scan_1",
+      "type": "scan",
+      "location": "wave2_scan_1",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_a_3"
+    },
+    {
+      "id": "wave2_scan_2",
+      "type": "scan",
+      "location": "wave2_scan_2",
+      "required_capability": "scan",
+      "sets_state": "wave2_state_b_3"
+    },
+    {
+      "id": "wave2_delivery_1",
+      "type": "deliver",
+      "item": "wave2_item_1",
+      "pickup": "wave2_1_pick",
+      "dropoff": "wave2_1_drop",
+      "required_capability": "sterile",
+      "preconditions": [
+        "wave2_state_a_3"
+      ]
+    },
+    {
+      "id": "wave2_delivery_2",
+      "type": "deliver",
+      "item": "wave2_item_2",
+      "pickup": "wave2_2_pick",
+      "dropoff": "wave2_2_drop",
+      "required_capability": "precision",
+      "preconditions": [
+        "wave2_state_b_3"
+      ]
+    }
+  ]
+}

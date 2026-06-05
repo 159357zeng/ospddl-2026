@@ -1,0 +1,12 @@
+{
+  "id": "deadlock_resource_conflict",
+  "scenario": "deadlock_case_001",
+  "actions": [
+    {"time": 0, "robot": "bot_w", "action": "move", "from": "north_parking", "to": "west", "duration": 1},
+    {"time": 1, "robot": "bot_w", "action": "pickup", "task": "west_to_east", "duration": 1},
+    {"time": 2, "robot": "bot_w", "action": "move", "from": "west", "to": "corridor_w", "duration": 1, "resource": "single_lane"},
+    {"time": 0, "robot": "bot_e", "action": "move", "from": "south_parking", "to": "east", "duration": 1},
+    {"time": 1, "robot": "bot_e", "action": "pickup", "task": "east_to_west", "duration": 1},
+    {"time": 2, "robot": "bot_e", "action": "move", "from": "east", "to": "corridor_e", "duration": 1, "resource": "single_lane"}
+  ]
+}
